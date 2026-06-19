@@ -1,0 +1,168 @@
+/* Estilos para el modo oscuro */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+/* Estilos para el sidebar en modo oscuro */
+body.dark-mode .MuiDrawer-paper,
+body.dark-mode .MuiPaper-root {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* Estilos para texto y encabezados en modo oscuro */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6,
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode li {
+  color: #e0e0e0;
+}
+
+/* Estilos para cajas y contenedores en modo oscuro */
+body.dark-mode .MuiBox-root:not(.MuiBox-root:has(.MuiIconButton-root)),
+body.dark-mode .MuiContainer-root,
+body.dark-mode .MuiPaper-root,
+body.dark-mode main,
+body.dark-mode main > div {
+  background-color: #1e1e1e;
+}
+
+/* Estilos para botones en modo oscuro */
+body.dark-mode .MuiButton-root,
+body.dark-mode .MuiIconButton-root {
+  color: #e0e0e0;
+}
+
+/* Estilos para scrollbar en modo oscuro */
+body.dark-mode *::-webkit-scrollbar-track {
+  background: #2c2c2c;
+}
+
+body.dark-mode *::-webkit-scrollbar-thumb {
+  background: #666;
+}
+
+/* Estilos para enlaces en modo oscuro */
+body.dark-mode a {
+  color: #90caf9;
+}
+
+/* Estilos para tarjetas en modo oscuro */
+body.dark-mode .MuiCard-root {
+  background-color: #2c2c2c;
+}
+
+/* Estilos para divisores en modo oscuro */
+body.dark-mode .MuiDivider-root {
+  background-color: #444;
+}
+
+/* Estilos para tablas en modo oscuro */
+body.dark-mode .MuiTable-root,
+body.dark-mode .MuiTableCell-root {
+  background-color: #2c2c2c;
+  color: #e0e0e0;
+  border-color: #444;
+}
+
+/* Estilos para entradas de texto en modo oscuro */
+body.dark-mode .MuiInputBase-root,
+body.dark-mode .MuiOutlinedInput-root {
+  color: #e0e0e0;
+  border-color: #444;
+}
+
+body.dark-mode .MuiOutlinedInput-notchedOutline {
+  border-color: #444;
+}
+
+/* Estilos específicos para el fondo principal */
+body.dark-mode main {
+  background-color: #121212;
+}
+
+/* Estilos para chips en modo oscuro */
+body.dark-mode .MuiChip-root {
+  background-color: #333;
+  color: #e0e0e0;
+}
+
+/* Estilos para tooltips en modo oscuro */
+body.dark-mode .MuiTooltip-tooltip {
+  background-color: #333;
+  color: #e0e0e0;
+}
+
+/* Estilos para iconos en modo oscuro */
+body.dark-mode .MuiSvgIcon-root {
+  color: #e0e0e0;
+}
+
+/* Estilos para el footer en modo oscuro */
+body.dark-mode footer {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border-top: 1px solid #333;
+}
+
+/* Estilos para tabs en modo oscuro */
+body.dark-mode .MuiTabs-root {
+  background-color: #2c2c2c;
+  border-color: #444;
+}
+
+body.dark-mode .MuiTab-root {
+  color: #bdbdbd;
+}
+
+body.dark-mode .MuiTab-root.Mui-selected {
+  color: #90caf9;
+}
+
+body.dark-mode .MuiTabs-indicator {
+  background-color: #90caf9;
+}
+
+/* Estilos específicos para la página ValorAgregado */
+body.dark-mode .MuiPaper-root .MuiTabs-root {
+  background-color: #2c2c2c;
+}
+
+body.dark-mode .MuiCardHeader-root {
+  background-color: #333;
+  border-color: #444;
+}
+
+body.dark-mode .MuiCardContent-root {
+  background-color: #2c2c2c;
+}
+
+body.dark-mode .MuiAvatar-root {
+  background-color: #444;
+}
+
+/* Estilos para gradientes y colores de fondo específicos */
+body.dark-mode [style*="background: linear-gradient"],
+body.dark-mode [style*="background-color: #f5f7ff"],
+body.dark-mode [style*="background: linear-gradient(90deg, #4070F4 0%, #6E8EF7 100%)"] {
+  background: linear-gradient(90deg, #1a2744 0%, #2c3e67 100%) !important;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode [style*="background-color: #e3f2fd"],
+body.dark-mode [style*="bgcolor: '#e3f2fd'"],
+body.dark-mode [style*="bgcolor: '#f0f8ff'"],
+body.dark-mode [style*="bgcolor: '#f5f7ff'"] {
+  background-color: #1e2a3a !important;
+}
+
+/* Transición suave para todos los elementos */
+body.dark-mode * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+} 

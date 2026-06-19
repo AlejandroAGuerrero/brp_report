@@ -1,0 +1,25 @@
+.App {
+  display: flex;
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+[data-theme="light"] .App {
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+[data-theme="dark"] .App {
+  background-color: #1a2035;
+  color: #f0f2f5;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+  transition: margin-left 0.3s;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  transition: color 0.3s;
+}
